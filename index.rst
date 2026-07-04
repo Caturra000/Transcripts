@@ -9,6 +9,7 @@
    :glob:
    :caption: ARCHIVES
 
+   archives/programming-dynamic-task-graph-using-modern-cpp.md
    archives/why-stm-can-be-more-than-a-research-toy.md
    archives/software-transactional-memory-why-is-it-only-a-research-toy.md
    archives/discovering-a-user-facing-concept.md
