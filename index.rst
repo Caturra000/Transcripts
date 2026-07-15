@@ -9,6 +9,7 @@
    :glob:
    :caption: ARCHIVES
 
+   archives/same-cpp-but-quicker-to-the-finish-line.md
    archives/in-search-of-the-perfect-return.md
    archives/programming-dynamic-task-graph-using-modern-cpp.md
    archives/why-stm-can-be-more-than-a-research-toy.md
