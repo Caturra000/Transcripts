@@ -10,7 +10,7 @@
 
 注意：此为 **AI 翻译生成** 的中文转录稿，详细说明请参阅仓库中的 [README](/README.md) 文件。
 
-备注：我也写过的两篇关联的文章。一篇是折腾使用方式：[**尝试 io_uring 低层接口编程**](https://www.bluepuni.com/archives/io-uring-low-level-programming/)，另一篇是谈论 I/O 调度（读无聊代码）：[**Linux 内核的 io_uring 任务调度**](https://www.bluepuni.com/archives/linux-io-uring-task-scheduling/)。
+备注：我也写过两篇关联的文章。一篇是折腾使用方式：[**尝试 io_uring 低层接口编程**](https://www.bluepuni.com/archives/io-uring-low-level-programming/)，另一篇是谈论 I/O 调度（读无聊代码）：[**Linux 内核的 io_uring 任务调度**](https://www.bluepuni.com/archives/linux-io-uring-task-scheduling/)。
 
 -------
 
