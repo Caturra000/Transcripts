@@ -9,6 +9,7 @@
    :glob:
    :caption: ARCHIVES
 
+   archives/the-design-and-evolution-of-io-uring.md
    archives/making-cpp-standard-parallelism-multidimensional.md
    archives/not-getting-lost-in-translations.md
    archives/same-cpp-but-quicker-to-the-finish-line.md
