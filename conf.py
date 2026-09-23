@@ -9,7 +9,7 @@ import os
 import sys
 import re
 import docutils.nodes
-sys.path.insert(0, os.path.abspath('_sphinx_spec'))
+sys.path.insert(0, os.path.abspath('_sphinx'))
 
 project = 'Caturra的中文转录小站'
 copyright = '2025, Caturra'
