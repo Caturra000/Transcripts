@@ -14,7 +14,6 @@
    archives/making-cpp-standard-parallelism-multidimensional.md
    archives/not-getting-lost-in-translations.md
    archives/same-cpp-but-quicker-to-the-finish-line.md
-   archives/in-search-of-the-perfect-return.md
    archives/programming-dynamic-task-graph-using-modern-cpp.md
    archives/why-stm-can-be-more-than-a-research-toy.md
    archives/software-transactional-memory-why-is-it-only-a-research-toy.md
